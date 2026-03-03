@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Remove default body margin */
+body {
+  margin: 0;
+}
